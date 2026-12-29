@@ -1,0 +1,8 @@
+{
+  "name": "Remix MiniCraft",
+  "description": "Gioco sandbox voxel 3D per computer con crafting, dimensioni, creature, armi, TNT, abitanti ed Enderdragon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

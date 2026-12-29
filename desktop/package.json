@@ -1,0 +1,40 @@
+{
+  "name": "bloxparty-desktop",
+  "version": "1.0.0",
+  "description": "BloxParty Windows Desktop (.exe) wrapper con multiplayer online",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:exe": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.bloxparty.game",
+    "productName": "BloxParty",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.cjs",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../public/BloxParty.html",
+        "to": "BloxParty.html"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "artifactName": "BloxParty.exe"
+    }
+  }
+}
